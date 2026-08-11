@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lab1_AccessModifiers/Lab1_AccessModifiers.csproj" Id="4a77c2a0-8421-44ad-9b0a-43f8fbb6fb59" />
+  <Project Path="LabQuestion 3/LabQuestion 3.csproj" Id="5342e20b-308c-4387-8c31-666f2b3bc292" />
+  <Project Path="StudentClient/StudentClient.csproj" Id="a3731c2a-6d3f-4a7c-ae13-9df8de8da7da" />
+  <Project Path="StudentLibrary/StudentLibrary.csproj" Id="65c84f2c-1fde-4885-b841-74fd80aab89d" />
+</Solution>
